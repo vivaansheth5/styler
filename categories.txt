@@ -1,0 +1,59 @@
+# Styler keeps these 46 clothing and footwear categories (the first folder in each Myntra product link).
+# With the May 2023 Kaggle file they give exactly the numbers on the deck's filtering slide:
+#   823,254 unique links -> 418,566 in these categories -> 78,684 with 10+ ratings.
+# The deck does not list its 46 categories, so this list is a reconstruction that matches those totals.
+# Edit it and re-run  python scripts/prepare_data.py  +  python scripts/build_index.py  to change the catalogue.
+
+# Western and everyday wear
+tshirts
+shirts
+jeans
+trousers
+shorts
+track-pants
+dresses
+tops
+sweatshirts
+sweaters
+jackets
+blazers
+coats
+skirts
+leggings
+jeggings
+palazzos
+capris
+jumpsuit
+tunics
+shrug
+co-ords
+tracksuits
+
+# Ethnic wear
+kurtas
+kurta-sets
+kurtis
+sarees
+lehenga-choli
+ethnic-dresses
+nehru-jackets
+sherwani
+dhotis
+dupatta
+shawl
+patiala
+
+# Footwear
+casual-shoes
+sports-shoes
+heels
+flats
+sandals
+flip-flops
+boots
+
+# Basics
+briefs
+camisoles
+socks
+lounge-tshirts
