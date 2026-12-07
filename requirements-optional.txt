@@ -1,0 +1,4 @@
+# Optional extras. Styler works without them.
+sentence-transformers>=3.0   # run all-MiniLM-L6-v2 through PyTorch instead of ChromaDB's ONNX build
+waitress>=3.0                # sturdier web server than Flask's built-in one
+pytest>=8.0                  # python -m pytest

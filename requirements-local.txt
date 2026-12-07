@@ -1,0 +1,8 @@
+# Styler - everything needed for the stack described in the deck.
+flask>=3.0            # web app
+numpy>=1.26
+pandas>=2.1
+requests>=2.31        # Gemini API calls
+chromadb>=1.0         # vector store; also ships an ONNX build of all-MiniLM-L6-v2 (no PyTorch needed)
+scikit-learn>=1.4     # only used by the offline stand-in embedder (--offline)
+joblib>=1.3

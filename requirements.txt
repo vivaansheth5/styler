@@ -1,0 +1,8 @@
+# What Streamlit Community Cloud installs for the hosted app (streamlit_app.py).
+# To run Styler on your own computer instead, see README.md (it uses requirements-local.txt).
+streamlit>=1.33,<2
+numpy>=1.26
+pandas>=2.1
+requests>=2.31
+chromadb>=1.0,<2       # vector store; also brings the ONNX runtime that runs all-MiniLM-L6-v2
+pysqlite3-binary; sys_platform == "linux" and python_version < "3.14"
